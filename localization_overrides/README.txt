@@ -1,0 +1,1 @@
+Armenian localization overrides. These vector SVG files contain the Armenian lettering used by index.html. The TildaSans CSS fallback keeps the project independent of external CDN fonts. download_assets.py reapplies these files after downloading the original resources.

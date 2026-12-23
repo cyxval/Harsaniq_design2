@@ -1,0 +1,15 @@
+/* Offline fallback for Tilda Sans. If you run download_assets.py with internet access, it will try to fetch the original variable Tilda Sans font. */
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('SuisseIntl-Light_ddf7f648.woff') format('woff');
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('SuisseIntl-Regular_0c43e414.woff') format('woff');
+}
